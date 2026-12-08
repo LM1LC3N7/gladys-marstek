@@ -127,6 +127,5 @@ votre réseau peut la lire et la piloter.
 
 ## Avertissement
 
-Intégration non officielle, sans lien avec Marstek. Marstek et Venus sont des
-marques de leurs propriétaires. Changer le mode ou la puissance de charge agit
+Marstek et son logo sont des marques de Marstek Energy Inc., tout comme Venus. Cette intégration est non officielle, sans lien avec Marstek Energy Inc. ni approuvée par Marstek Energy Inc. Changer le mode ou la puissance de charge agit
 sur une vraie installation électrique : faites-le en connaissance de cause.

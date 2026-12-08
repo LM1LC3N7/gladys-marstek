@@ -119,6 +119,5 @@ network can read and control it.
 
 ## Disclaimer
 
-Unofficial integration, not affiliated with Marstek. Marstek and Venus are
-trademarks of their owners. Changing the mode or the charging power acts on a
+Marstek and its logo are trademarks of Marstek Energy Inc., as is Venus. This integration is unofficial and is not affiliated with, endorsed or sponsored by Marstek Energy Inc. Changing the mode or the charging power acts on a
 real electrical installation: do it knowingly.

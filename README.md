@@ -91,5 +91,4 @@ firmware knowledge of these projects, read as documentation (no code copied):
 
 ## License
 
-Apache-2.0. Marstek and Venus are trademarks of their owners; this project is
-not affiliated with Marstek.
+Apache-2.0. Marstek and its logo are trademarks of Marstek Energy Inc., as is Venus. This integration is unofficial and is not affiliated with, endorsed or sponsored by Marstek Energy Inc.

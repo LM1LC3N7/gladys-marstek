@@ -132,3 +132,4 @@ up to date at the end of every milestone.
   with the fragile firmware warning; unreachable after three silent rounds.
 - **`gladys_version >= 5.0.0`**: mediated discovery (4.84), categories in the
   manifest (4.86), energy features of external devices (5.0).
+- 2026-12-08 — Logo: permitted; header logo of https://marstekenergy.com (cdn/shop/files/Marstek_logo_-1.png, via WebFetch: www.marstekenergy.com answers 403 to curl); terms https://marstekenergy.com/policies/terms-of-service have no clause on logos; holder read in section 20 (Contact): Marstek Energy Inc. No THIRD_PARTY_NOTICES.md in this repo.
